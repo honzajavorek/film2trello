@@ -61,3 +61,6 @@ target/
 
 # ruff
 .ruff_cache
+
+# 1Password-mounted secrets
+.env
